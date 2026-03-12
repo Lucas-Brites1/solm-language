@@ -1,0 +1,16 @@
+#ifndef SOLM_STATE_H
+#define SOLM_STATE_H
+
+typedef enum solm_state_e {
+  SOLM_OK = 0,
+  SOLM_ERR_OUT_OF_MEMORY,
+  SOLM_ERR_NULL_POINTER,
+  SOLM_ERR_ALLOCATION,
+  SOLM_ERR_INVALID_ARGUMENT,
+  SOLM_WARN_BYTE_REPR_DEFAULT_VALUE,
+  SOLM_WARN_SIZE_PALLOC_DEFAULT_VALUE,
+} SolmState;
+
+char* context_state_to_string();
+
+#endif // SOLM_STATE_H
